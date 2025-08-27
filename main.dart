@@ -45,7 +45,7 @@ Future<Map<String, dynamic>?> login() async {
     final response = await http.post(
       Uri.parse('$_baseUrl/login'),
       headers: {'Content-Type': 'application/json'},
-      body: jsonEncode({'username': username, 'password': password}),
+      body: jsonEncode({'username ': username, 'password ': password}),
     );
 
     if (response.statusCode == 200) {
