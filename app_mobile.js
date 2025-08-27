@@ -105,7 +105,7 @@ app.get('/expenses/all/:userId', async (req, res) => {
     res.status(500).json({ error: 'Database error' });
   }
 });
-
+//------------Order today--------
 app.get('/expenses/today/:userId', async (req, res) => {
   try {
     const { userId } = req.params;
@@ -119,7 +119,7 @@ app.get('/expenses/today/:userId', async (req, res) => {
     res.status(500).json({ error: 'Database error' });
   }
 });
-
+//-------------search---------------
 app.get('/expenses/search/:userId', async (req, res) => {
   try {
     const { userId } = req.params;
