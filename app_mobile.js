@@ -151,7 +151,7 @@ app.post('/expenses/add', async (req, res) => {
     res.status(500).json({ error: 'Database error' });
   }
 });
-
+//----------------delete item-----------
 app.delete('/expenses/delete/:expenseId/:userId', async (req, res) => {
   try {
     const { expenseId, userId } = req.params;
