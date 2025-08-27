@@ -134,7 +134,7 @@ app.get('/expenses/search/:userId', async (req, res) => {
     res.status(500).json({ error: 'Database error' });
   }
 });
-
+//-------------add item-----------
 app.post('/expenses/add', async (req, res) => {
   try {
     const { userId, item, paid } = req.body || {};
